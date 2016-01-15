@@ -1,3 +1,11 @@
 Roadmap for IKForth
 
-* Migrate from OpenWatcom's wasm to flat assembler
+* Migrate from OpenWatcom's wasm to flat assembler (fasm).
+* Implement native Linux x86 loader with either C (gcc) or assembler (fasm).
+* Implement platform-specific Forth words for Linux x86.
+* Migrate from OpenWatcom's wmake to GNU's make.
+* Switch to Direct Threaded Code (DTC).
+* Implement bare-bones assembler to support meta-compilation.
+* Implement bare-bones IKForth kernel using assembler above:
+    * use STDIN for input
+    * use STDOUT for output
