@@ -4,6 +4,7 @@ Roadmap for IKForth
 * Migrate from OpenWatcom's wasm to flat assembler (fasm) - see [#3](../issues/3).
 
 # TODO
+* Implement [readline](https://cnswww.cns.cwru.edu/php/chet/readline/rltop.html)-like editing capabilities in ACCEPT (WIN-ACCEPT currently)
 * Implement native Linux x86 loader with either C (gcc) or assembler (fasm)
     * proper signal handling
 * Implement platform-specific Forth words for Linux x86.
