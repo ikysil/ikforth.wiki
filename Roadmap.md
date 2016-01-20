@@ -1,7 +1,7 @@
 Roadmap for IKForth
 
 # DONE
-* Migrate from OpenWatcom's wasm to flat assembler (fasm) - see [#3](../../issues/3).
+* Migrate from OpenWatcom's wasm to flat assembler (fasm) - see [#3](../issues/3).
 
 # TODO
 * Implement native Linux x86 loader with either C (gcc) or assembler (fasm)
