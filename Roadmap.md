@@ -2,6 +2,7 @@ Roadmap for IKForth
 
 # DONE
 * Migrate from OpenWatcom's wasm to flat assembler (fasm) - see [#3](../issues/3).
+* Support for Direct Threaded Code (DTC).
 
 # TODO
 * Implement [readline](https://cnswww.cns.cwru.edu/php/chet/readline/rltop.html)-like editing capabilities in ACCEPT (WIN-ACCEPT currently)
@@ -9,7 +10,6 @@ Roadmap for IKForth
     * proper signal handling
 * Implement platform-specific Forth words for Linux x86.
 * Migrate from OpenWatcom's wmake to GNU's make.
-* Switch to Direct Threaded Code (DTC).
 * Implement bare-bones assembler to support meta-compilation.
 * Implement bare-bones IKForth kernel using assembler above:
     * use STDIN for input
