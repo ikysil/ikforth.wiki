@@ -1,4 +1,4 @@
-Welcome to the IKForth-legacy wiki!
+Welcome to the IKForth wiki!
 
 * [[Roadmap]]
 * [[HOWTO: Build]]
